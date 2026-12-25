@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Boutique Playbook Landing Page
  * Description: Replaces the WordPress homepage with the Boutique Instagram Marketing Playbook landing page.
- * Version: 1.0.8
+ * Version: 1.0.9
  * Requires at least: 5.2
  * Requires PHP: 7.4
  */
@@ -12,18 +12,42 @@ if (!defined('ABSPATH')) {
 }
 
 define('BOUTIQUE_PLAYBOOK_LANDING_URL', plugin_dir_url(__FILE__));
-define('BOUTIQUE_PLAYBOOK_LANDING_VERSION', '1.0.8');
+define('BOUTIQUE_PLAYBOOK_LANDING_VERSION', '1.0.9');
 
 function boutique_playbook_landing_enqueue_styles()
 {
-    if (!is_front_page()) {
+    if (is_front_page()) {
+        wp_enqueue_style(
+            'boutique-playbook-landing',
+            BOUTIQUE_PLAYBOOK_LANDING_URL . 'style.css',
+            array(),
+            BOUTIQUE_PLAYBOOK_LANDING_VERSION
+        );
+        return;
+    }
+
+    $is_payment_endpoint = function_exists('is_wc_endpoint_url')
+        && (is_wc_endpoint_url('order-pay') || is_wc_endpoint_url('order-received'));
+    $is_woocommerce_page = (function_exists('is_woocommerce') && is_woocommerce())
+        || (function_exists('is_cart') && is_cart())
+        || (function_exists('is_checkout') && is_checkout())
+        || $is_payment_endpoint;
+
+    if (!$is_woocommerce_page) {
         return;
     }
 
     wp_enqueue_style(
-        'boutique-playbook-landing',
-        BOUTIQUE_PLAYBOOK_LANDING_URL . 'style.css',
+        'boutique-playbook-woocommerce-fonts',
+        'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap',
         array(),
+        null
+    );
+
+    wp_enqueue_style(
+        'boutique-playbook-woocommerce',
+        BOUTIQUE_PLAYBOOK_LANDING_URL . 'woocommerce.css',
+        array('boutique-playbook-woocommerce-fonts'),
         BOUTIQUE_PLAYBOOK_LANDING_VERSION
     );
 }
