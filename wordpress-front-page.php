@@ -15,7 +15,7 @@ $description = 'A practical 61-page Instagram marketing playbook for saree, kurt
 <head>
   <meta charset="<?php bloginfo('charset'); ?>">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#5B0F38">
+  <meta name="theme-color" content="#140D12">
   <meta name="description" content="<?php echo esc_attr($description); ?>">
   <link rel="canonical" href="<?php echo esc_url($site_url); ?>">
   <meta property="og:type" content="website">
