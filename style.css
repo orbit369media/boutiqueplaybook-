@@ -338,3 +338,66 @@ body.boutique-playbook-landing button.back-to-top:hover {
   background-color: var(--gold);
   color: var(--ink);
 }
+
+body.boutique-playbook-landing {
+  color: var(--ivory);
+  background-color: var(--night);
+  font-family: var(--sans);
+}
+
+body.boutique-playbook-landing .site-header,
+body.boutique-playbook-landing .site-footer,
+body.boutique-playbook-landing .mobile-buy-bar {
+  color: var(--ivory);
+  background-color: var(--night);
+}
+
+body.boutique-playbook-landing .site-header .wordmark,
+body.boutique-playbook-landing .site-footer .wordmark {
+  color: var(--ivory);
+}
+
+body.boutique-playbook-landing .site-header .wordmark span,
+body.boutique-playbook-landing .site-footer .wordmark span {
+  color: var(--gold);
+}
+
+body.boutique-playbook-landing #top h1,
+body.boutique-playbook-landing #top h2,
+body.boutique-playbook-landing #top h3 {
+  color: var(--ivory);
+  font-family: var(--serif);
+  font-weight: 500;
+}
+
+body.boutique-playbook-landing #top h1 {
+  font-size: clamp(3rem, 6vw, 5.8rem);
+  line-height: .96;
+}
+
+body.boutique-playbook-landing #top h2 {
+  font-size: clamp(2.5rem, 4.6vw, 3.9rem);
+  line-height: .98;
+}
+
+body.boutique-playbook-landing #top h3 {
+  font-size: 1.65rem;
+  line-height: 1.12;
+}
+
+body.boutique-playbook-landing #top h1 em,
+body.boutique-playbook-landing #top h2 em {
+  color: var(--gold);
+}
+
+body.boutique-playbook-landing #top .about h2 {
+  font-size: clamp(2.4rem, 4.2vw, 3.7rem);
+}
+
+body.boutique-playbook-landing #top .purchase h2 {
+  font-size: clamp(2.6rem, 5vw, 4.5rem);
+}
+
+body.boutique-playbook-landing .site-footer nav a {
+  color: var(--gold);
+}
