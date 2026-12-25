@@ -238,12 +238,6 @@ h1 em, h2 em { color: var(--gold); font-weight: 400; }
 .purchase-price { margin: 1.4rem 0 1rem; color: var(--gold); font-family: var(--serif); font-size: 3.1rem; line-height: 1; }
 .purchase-price span { color: var(--muted-wine); font-family: var(--sans); font-size: .76rem; letter-spacing: .04em; }
 
-.site-footer { padding: 2.8rem 1.25rem 5.5rem; background: var(--night); text-align: center; }
-.site-footer > p { margin: .85rem 0; color: var(--muted-wine); font-size: .78rem; }
-.site-footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: .65rem 1.25rem; margin: 1.25rem auto; }
-.site-footer nav a { color: var(--gold); font-size: .78rem; text-decoration-color: var(--line); text-underline-offset: 4px; }
-.site-footer .copyright { margin-top: 1.5rem; font-size: .7rem; }
-
 .mobile-buy-bar {
   position: fixed;
   z-index: 10;
@@ -303,7 +297,6 @@ h1 em, h2 em { color: var(--gold); font-weight: 400; }
   .chapter-list { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 3rem; }
   .purchase { padding-block: 4rem; }
   .purchase-card { padding: 3.5rem 2rem; }
-  .site-footer { padding-bottom: 2.5rem; }
 }
 
 @media (min-width: 900px) {
@@ -358,19 +351,16 @@ body.boutique-playbook-landing {
 }
 
 body.boutique-playbook-landing .site-header,
-body.boutique-playbook-landing .site-footer,
 body.boutique-playbook-landing .mobile-buy-bar {
   color: var(--ivory);
   background-color: var(--night);
 }
 
-body.boutique-playbook-landing .site-header .wordmark,
-body.boutique-playbook-landing .site-footer .wordmark {
+body.boutique-playbook-landing .site-header .wordmark {
   color: var(--ivory);
 }
 
-body.boutique-playbook-landing .site-header .wordmark span,
-body.boutique-playbook-landing .site-footer .wordmark span {
+body.boutique-playbook-landing .site-header .wordmark span {
   color: var(--gold);
 }
 
@@ -408,8 +398,4 @@ body.boutique-playbook-landing #top .about h2 {
 
 body.boutique-playbook-landing #top .purchase h2 {
   font-size: clamp(2.6rem, 5vw, 4.5rem);
-}
-
-body.boutique-playbook-landing .site-footer nav a {
-  color: var(--gold);
 }

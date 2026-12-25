@@ -160,18 +160,6 @@
     </section>
   </main>
 
-  <footer class="site-footer">
-    <a class="wordmark" href="#top">Gowtham <span>Digital</span></a>
-    <p>Rajahmundry, Andhra Pradesh</p>
-    <nav aria-label="Footer">
-      <a href="mailto:CONTACT_EMAIL">Contact</a>
-      <a href="/privacy-policy/">Privacy</a>
-      <a href="/terms/">Terms</a>
-      <a href="/refund-policy/">Refund policy</a>
-    </nav>
-    <p class="copyright">© <span id="year">2026</span> Gowtham Digital</p>
-  </footer>
-
   <div class="mobile-buy-bar">
     <span>Playbook <strong>₹299</strong></span>
     <a class="button button-small" href="#purchase" data-buy>Buy now</a>
@@ -192,8 +180,6 @@
         button.addEventListener("click", (event) => event.preventDefault());
       }
     });
-    document.getElementById("year").textContent = new Date().getFullYear();
-
     const backToTopButton = document.querySelector(".back-to-top");
     const updateBackToTopVisibility = () => {
       backToTopButton.hidden = window.scrollY < 420;

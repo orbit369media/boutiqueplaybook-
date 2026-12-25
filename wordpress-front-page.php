@@ -178,18 +178,6 @@ if (function_exists('wp_body_open')) {
     </section>
   </main>
 
-  <footer class="site-footer">
-    <a class="wordmark" href="#top">Gowtham <span>Digital</span></a>
-    <p>Rajahmundry, Andhra Pradesh</p>
-    <nav aria-label="Footer">
-      <a href="mailto:CONTACT_EMAIL">Contact</a>
-      <a href="<?php echo esc_url(home_url('/privacy-policy/')); ?>">Privacy</a>
-      <a href="<?php echo esc_url(home_url('/terms/')); ?>">Terms</a>
-      <a href="<?php echo esc_url(home_url('/refund-policy/')); ?>">Refund policy</a>
-    </nav>
-    <p class="copyright">© <span id="year"><?php echo esc_html(wp_date('Y')); ?></span> Gowtham Digital</p>
-  </footer>
-
   <div class="mobile-buy-bar">
     <span>Playbook <strong>₹299</strong></span>
     <a class="button button-small" href="#purchase" data-buy>Buy now</a>
