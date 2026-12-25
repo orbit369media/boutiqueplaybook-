@@ -340,6 +340,10 @@ body.boutique-playbook-landing button.back-to-top:hover {
   color: var(--ink);
 }
 
+body.boutique-playbook-landing #ast-scroll-top {
+  display: none !important;
+}
+
 body.boutique-playbook-landing {
   color: var(--ivory);
   background-color: var(--night);
