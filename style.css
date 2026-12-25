@@ -322,3 +322,14 @@ body.boutique-playbook-landing a.button:focus-visible {
   background-color: var(--ivory);
   color: var(--wine);
 }
+
+body.boutique-playbook-landing button.back-to-top {
+  border-color: var(--gold);
+  background-color: var(--wine);
+  color: var(--gold);
+}
+
+body.boutique-playbook-landing button.back-to-top:hover {
+  background-color: var(--gold);
+  color: var(--ink);
+}
