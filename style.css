@@ -310,3 +310,15 @@ h1 em, h2 em { color: var(--wine); font-weight: 400; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; }
 }
+
+body.boutique-playbook-landing a.button {
+  border-color: var(--gold);
+  background-color: var(--gold);
+  color: var(--ink);
+}
+
+body.boutique-playbook-landing a.button:hover,
+body.boutique-playbook-landing a.button:focus-visible {
+  background-color: var(--ivory);
+  color: var(--wine);
+}
