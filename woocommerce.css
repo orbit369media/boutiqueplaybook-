@@ -214,6 +214,7 @@ body.woocommerce #place_order {
   letter-spacing: .05em;
   line-height: 1.2;
   text-transform: uppercase;
+  white-space: nowrap;
   transition: background-color .18s ease, color .18s ease, transform .18s ease;
 }
 
@@ -340,19 +341,21 @@ body.woocommerce-shop ul.products li.product .price ins {
   text-decoration: none;
 }
 
-body.woocommerce-shop ul.products li.product .onsale {
+body.woocommerce-shop ul.products li.product .onsale,
+body.woocommerce-shop ul.products li.product .ast-onsale-card {
   min-height: auto;
   min-width: auto;
   margin: .8rem;
   padding: .35rem .65rem;
-  border: 1px solid var(--boutique-gold);
+  border: 1px solid var(--boutique-gold) !important;
   border-radius: 0;
-  background: var(--boutique-night);
-  color: var(--boutique-gold);
+  background: var(--boutique-night) !important;
+  color: var(--boutique-gold) !important;
   font-family: "Manrope", Arial, sans-serif;
   font-size: .68rem;
   font-weight: 600;
   line-height: 1.2;
+  box-shadow: none;
 }
 
 body.woocommerce-shop ul.products li.product .button {
@@ -476,7 +479,8 @@ body.woocommerce-page .shop_table .order-total .amount {
 
 body.woocommerce-cart .cart_totals h2 {
   margin: 0 0 1rem;
-  background: transparent;
+  background: transparent !important;
+  color: var(--boutique-ivory) !important;
 }
 
 body.woocommerce-cart .cart_totals table {
@@ -788,6 +792,10 @@ body.woocommerce-order-pay .woocommerce-info {
     flex: 1 1 140px;
     width: auto;
     min-width: 0;
+  }
+
+  body.woocommerce-cart .woocommerce-cart-form .coupon button {
+    padding-inline: .8rem;
   }
 
   body.woocommerce-cart .woocommerce-cart-form button[name="update_cart"] {
