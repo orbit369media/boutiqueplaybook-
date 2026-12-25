@@ -197,6 +197,7 @@ if (function_exists('wp_body_open')) {
 
   <button class="back-to-top" type="button" aria-label="Back to top" title="Back to top" hidden>
     <span aria-hidden="true">↑</span>
+    <span class="back-to-top-label">Back to top</span>
   </button>
 
   <script>
