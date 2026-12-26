@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Boutique Playbook Landing Page
  * Description: Replaces the WordPress homepage with the Boutique Instagram Marketing Playbook landing page.
- * Version: 1.0.10
+ * Version: 1.0.13
  * Requires at least: 5.2
  * Requires PHP: 7.4
  */
@@ -12,7 +12,7 @@ if (!defined('ABSPATH')) {
 }
 
 define('BOUTIQUE_PLAYBOOK_LANDING_URL', plugin_dir_url(__FILE__));
-define('BOUTIQUE_PLAYBOOK_LANDING_VERSION', '1.0.10');
+define('BOUTIQUE_PLAYBOOK_LANDING_VERSION', '1.0.13');
 
 function boutique_playbook_landing_enqueue_styles()
 {
@@ -50,8 +50,22 @@ function boutique_playbook_landing_enqueue_styles()
         array('boutique-playbook-woocommerce-fonts'),
         BOUTIQUE_PLAYBOOK_LANDING_VERSION
     );
+
+    wp_enqueue_script(
+        'boutique-playbook-woocommerce',
+        BOUTIQUE_PLAYBOOK_LANDING_URL . 'woocommerce.js',
+        array(),
+        BOUTIQUE_PLAYBOOK_LANDING_VERSION,
+        true
+    );
 }
 add_action('wp_enqueue_scripts', 'boutique_playbook_landing_enqueue_styles', 100);
+
+function boutique_playbook_landing_disable_coupons($enabled)
+{
+    return false;
+}
+add_filter('woocommerce_coupons_enabled', 'boutique_playbook_landing_disable_coupons');
 
 function boutique_playbook_landing_document_title($title)
 {

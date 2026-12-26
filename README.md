@@ -9,4 +9,4 @@ This repository contains the static page preview and an installable WordPress pl
 3. Upload the ZIP, install it, and activate **Boutique Playbook Landing Page**.
 4. Visit the site homepage to preview it. Deactivate the plugin to restore the previous homepage.
 
-The full playbook PDF is intentionally excluded. The WooCommerce styles are isolated in `woocommerce.css` and do not change the homepage styles or payment processing.
+The full playbook PDF is intentionally excluded. WooCommerce-specific styling and quantity controls are isolated in `woocommerce.css` and `woocommerce.js`; coupon entry is disabled because the store is not offering coupons. These changes do not affect the homepage styles or payment processing.
