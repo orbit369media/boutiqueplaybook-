@@ -109,6 +109,86 @@ body.woocommerce-page #masthead .menu-toggle .ast-mobile-svg {
 }
 
 @media (max-width: 921px) {
+  body.woocommerce.ast-header-break-point #masthead .ast-site-identity,
+  body.woocommerce-page.ast-header-break-point #masthead .ast-site-identity {
+    pointer-events: none;
+  }
+
+  body.woocommerce.ast-header-break-point #masthead .menu-toggle,
+  body.woocommerce-page.ast-header-break-point #masthead .menu-toggle {
+    position: relative;
+    z-index: 1000;
+  }
+
+  body.woocommerce.ast-header-break-point #masthead .ast-mobile-header-content,
+  body.woocommerce-page.ast-header-break-point #masthead .ast-mobile-header-content {
+    display: none !important;
+  }
+
+  body.woocommerce.ast-header-break-point #masthead .boutique-mobile-menu,
+  body.woocommerce-page.ast-header-break-point #masthead .boutique-mobile-menu {
+    position: fixed;
+    top: 82px;
+    left: 0;
+    z-index: 99999;
+    width: 100vw;
+    margin: 0;
+    padding: 0;
+    border: 1px solid var(--boutique-gold);
+    background: var(--boutique-night) !important;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, .45);
+  }
+
+  body.woocommerce.ast-header-break-point #masthead .boutique-mobile-menu a,
+  body.woocommerce-page.ast-header-break-point #masthead .boutique-mobile-menu a {
+    display: flex !important;
+    width: 100%;
+    min-height: 44px;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 0 20px;
+    border-bottom: 1px solid var(--boutique-gold);
+    background: var(--boutique-night) !important;
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF;
+    font-family: "Manrope", Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 44px;
+    letter-spacing: .04em;
+    text-shadow: 0 0 1px rgba(255, 255, 255, .8);
+    text-decoration: none;
+  }
+
+  body.woocommerce.ast-header-break-point #masthead .boutique-mobile-menu a:last-child,
+  body.woocommerce-page.ast-header-break-point #masthead .boutique-mobile-menu a:last-child {
+    border-bottom: 0;
+  }
+
+  body.woocommerce.ast-header-break-point #masthead .boutique-mobile-menu a:hover,
+  body.woocommerce-page.ast-header-break-point #masthead .boutique-mobile-menu a:hover,
+  body.woocommerce.ast-header-break-point #masthead .boutique-mobile-menu a:focus,
+  body.woocommerce-page.ast-header-break-point #masthead .boutique-mobile-menu a:focus,
+  body.woocommerce.ast-header-break-point #masthead .boutique-mobile-menu a:active,
+  body.woocommerce-page.ast-header-break-point #masthead .boutique-mobile-menu a:active {
+    color: var(--boutique-gold) !important;
+  }
+
+  body.woocommerce.ast-header-break-point #masthead,
+  body.woocommerce-page.ast-header-break-point #masthead {
+    position: relative;
+  }
+
+  body.woocommerce.ast-header-break-point #masthead .ast-mobile-header-wrap,
+  body.woocommerce-page.ast-header-break-point #masthead .ast-mobile-header-wrap,
+  body.woocommerce.ast-header-break-point #masthead .ast-mobile-header,
+  body.woocommerce-page.ast-header-break-point #masthead .ast-mobile-header,
+  body.woocommerce.ast-header-break-point #masthead .ast-mobile-header-content,
+  body.woocommerce-page.ast-header-break-point #masthead .ast-mobile-header-content {
+    position: relative;
+    z-index: 100;
+  }
+
   body.woocommerce.ast-header-break-point #masthead .ast-builder-menu-mobile,
   body.woocommerce-page.ast-header-break-point #masthead .ast-builder-menu-mobile,
   body.woocommerce.ast-header-break-point #masthead .ast-builder-menu-mobile .main-header-menu,
@@ -147,6 +227,22 @@ body.woocommerce-page #masthead .menu-toggle .ast-mobile-svg {
   body.woocommerce.ast-header-break-point .ast-mobile-popup-content .main-header-menu a,
   body.woocommerce-page.ast-header-break-point .ast-mobile-popup-content .main-header-menu a {
     color: var(--boutique-ivory) !important;
+    display: flex !important;
+    min-height: 44px !important;
+    align-items: center !important;
+    padding: 0 20px !important;
+    font-size: 13px !important;
+    font-weight: 700 !important;
+    line-height: 44px !important;
+    letter-spacing: .06em !important;
+  }
+
+  body.woocommerce.ast-header-break-point #masthead .ast-mobile-header-content .main-header-menu,
+  body.woocommerce-page.ast-header-break-point #masthead .ast-mobile-header-content .main-header-menu,
+  body.woocommerce.ast-header-break-point #masthead .ast-builder-menu-mobile .main-header-menu,
+  body.woocommerce-page.ast-header-break-point #masthead .ast-builder-menu-mobile .main-header-menu {
+    width: 100% !important;
+    min-height: 176px !important;
   }
 
   body.woocommerce.ast-header-break-point #masthead .ast-mobile-header-content .main-header-menu a:hover,
